@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>BancoEstado - Gestión Clientes</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <h1>BancoEstado - Gestión Clientes</h1>
+
+    <!-- Agregar Cliente con Cuenta RUT -->
+    <section>
+        <h2>Agregar Cliente con Cuenta RUT</h2>
+        <input id="nombreRUT" placeholder="Nombre" />
+        <input id="rutRUT" placeholder="RUT" />
+        <input id="numeroRUT" placeholder="Número Cuenta RUT" />
+        <input id="saldoRUT" placeholder="Saldo" type="number" />
+        <button onclick="agregarClienteRUT()">Agregar Cliente RUT</button>
+    </section>
+
+    <!-- Agregar Cliente con Cuenta de Ahorro -->
+    <section>
+        <h2>Agregar Cliente con Cuenta de Ahorro</h2>
+        <input id="nombreAH" placeholder="Nombre" />
+        <input id="rutAH" placeholder="RUT" />
+        <input id="numeroAH" placeholder="Número Cuenta Ahorro" />
+        <input id="saldoAH" placeholder="Saldo" type="number" />
+        <button onclick="agregarClienteAH()">Agregar Cliente Ahorro</button>
+    </section>
+
+    <!-- Lista de Cuentas -->
+    <section>
+        <h2>Lista de Cuentas de Clientes</h2>
+        <table id="tablaClientes">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>RUT</th>
+                    <th>Tipo Cuenta</th>
+                    <th>Número Cuenta</th>
+                    <th>Saldo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Alejandro Pérez",
+      "rut": "12345678-2",
+      "cuentaRUT": {
+        "numero": "12345678",
+        "saldo": 250000
+      },
+      "cuentasAhorro": [
+        {
+          "numero": "20001",
+          "saldo": 150000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Marta López",
+      "rut": "09876543-4",
+      "cuentaRUT": null,
+      "cuentasAhorro": [
+        {
+          "numero": "30001",
+          "saldo": 500000
+        },
+        {
+          "numero": "30002",
+          "saldo": 750000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Kurt Cobain",
+      "rut": "09111222-5",
+      "cuentaRUT": {
+        "numero": "09111222",
+        "saldo": 15000
+      },
+      "cuentasAhorro": [
+        {
+          "numero": "30003",
+          "saldo": 600000
+        }
+      ]
+    }
+  ]
+}
