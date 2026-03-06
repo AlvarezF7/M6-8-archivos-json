@@ -15,20 +15,8 @@ Este proyecto simula un sistema de gestión de cuentas de clientes para BancoEst
 
 ## Estructura del proyecto
 
-bancoestado/
-│
-├── server.js
-├── database.js
-├── clientes.json
-│
-├── models/
-│ └── clienteModel.js
-│
-└── public/
-├── index.html
-├── app.js
-└── css/
-└── styles.css
+![estructura](     )
+
 
 ## Funcionalidades
 - Listar todos los clientes y sus cuentas.  
@@ -42,7 +30,7 @@ bancoestado/
 - Formato de saldos en moneda local ($10.000).  
 - Inputs se limpian automáticamente tras agregar cuentas. 
 
-s.
+
 
 ## Endpoints de la API
 
@@ -67,3 +55,4 @@ s.
 3. Abrir Navegador http://localhost:3000.
 
 # Autor
+Fernanda Álvarez para curso Fullstack Javascript Sence.
