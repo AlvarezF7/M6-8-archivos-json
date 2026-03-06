@@ -15,7 +15,7 @@ Este proyecto simula un sistema de gestión de cuentas de clientes para BancoEst
 
 ## Estructura del proyecto
 
-![estructura](     )
+![estructura](https://github.com/AlvarezF7/M6-8-archivos-json/blob/main/public/img/estructura-p.png)
 
 
 ## Funcionalidades
